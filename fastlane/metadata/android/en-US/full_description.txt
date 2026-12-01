@@ -1,0 +1,17 @@
+BrowserX³ is a fast, lightweight Android web browser built on the system WebView. It is free and open source, with no account and no tracking.
+
+Features:
+
+• Tabs — open, switch, close and pin tabs; tab overview in cover-flow, grid or list view.
+• Toolbar on top — the search pill grows into a full editor, with a coloured light ring while a page loads, while you type, and briefly after scrolling. A bottom layout is also available, and the toolbar can hide while scrolling.
+• Address bar with Google search by default; DuckDuckGo and Bing can be chosen in Settings.
+• Bookmarks and history, which start empty; downloads via Android DownloadManager, with a downloads list.
+• Ad blocking — built-in list of around 200 ad and tracker networks, optional free EasyList and EasyPrivacy downloads, in-page ad-slot cleanup, a cookie-banner hider and HTTPS-Only mode.
+• BrowserX Shield — a free, server-less, app-only DNS filter that blocks ad and tracker domains for BrowserX only. It is not an IP-hiding VPN: your IP address stays the same and it cannot unblock geo-blocked sites.
+• Private tabs that save no history, profiles, and a Privacy X-Ray.
+• Reader Studio with read-aloud, find in page, desktop site, and print / save as PDF.
+• Dark mode — system, light or dark — with Material You dynamic colour.
+• Home page with search and quick links (Google, YouTube, Facebook).
+• In-app updates — check for a new version from Settings or the menu and install it without leaving the app.
+
+BrowserX³ uses the Android System WebView engine. It is written from scratch; no code is copied from any other browser.
