@@ -671,7 +671,7 @@ fun CandyStartPage(
 
         // Brand / Mode Header
         Text(
-            text = if (isPrivate) "Private Browsing" else "BrowserX³",
+            text = if (isPrivate) "Private Browsing" else "BrowserX",
             style = MaterialTheme.typography.headlineLarge,
             fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.primary

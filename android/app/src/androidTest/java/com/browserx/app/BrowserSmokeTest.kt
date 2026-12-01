@@ -30,7 +30,7 @@ class BrowserSmokeTest {
 
     @Test
     fun startPageAndToolbarAreVisible() {
-        waitForText("BrowserX³")
+        waitForText("BrowserX")
         // The 3-dot overflow menu lives in the toolbar.
         composeRule.onNodeWithContentDescription("Menu").assertIsDisplayed()
         composeRule.onNodeWithContentDescription("Privacy X-Ray").assertIsDisplayed()
@@ -38,7 +38,7 @@ class BrowserSmokeTest {
 
     @Test
     fun overflowMenuReachesSettingsAndUpdates() {
-        waitForText("BrowserX³")
+        waitForText("BrowserX")
         composeRule.onNodeWithContentDescription("Menu").performClick()
         composeRule.onNodeWithText("Settings").performClick()
         waitForText("Check for updates")
@@ -47,7 +47,7 @@ class BrowserSmokeTest {
 
     @Test
     fun tabCounterIsShownInToolbar() {
-        waitForText("BrowserX³")
+        waitForText("BrowserX")
         // One open tab, so the counter pill shows "1".
         composeRule.waitUntil(20_000) {
             composeRule.onAllNodesWithText("1").fetchSemanticsNodes().isNotEmpty()

@@ -626,7 +626,7 @@ fun SettingsScreen(
                         ) {
                             Column {
                                 Text(
-                                    "BrowserX³",
+                                    "BrowserX",
                                     style = MaterialTheme.typography.titleMedium,
                                     fontWeight = FontWeight.SemiBold
                                 )

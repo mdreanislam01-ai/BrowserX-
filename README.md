@@ -1,4 +1,4 @@
-# BrowserX³
+# BrowserX
 
 The user's own Android browser app — native Jetpack Compose + Android System WebView.
 
@@ -56,6 +56,6 @@ GitHub Actions builds the debug APK on every push and publishes it as the
 https://github.com/mdreanislam01-ai/BrowserX-/releases/latest/download/app-debug.apk
 
 ## License note
-BrowserX³ is written from scratch for this project. Candy Browser
+BrowserX is written from scratch for this project. Candy Browser
 (sk2andy/candy-browser) was used only as a feature reference — its code is
 not copied (PolyForm Noncommercial 1.0.0 license).
