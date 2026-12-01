@@ -6,8 +6,6 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-// Build number comes from CI (-PbrowserxBuild=<commit count>). Local builds default to 0.
-val buildNumber = (project.findProperty("browserxBuild") as String?)?.toIntOrNull() ?: 0
 
 // Optional private signing (keystore.properties is git-ignored). When it is missing we fall
 // back to the bundled BrowserX debug key so that every CI build has the SAME signature and
@@ -25,7 +23,7 @@ android {
         applicationId = "com.browserx.app"
         minSdk = 23
         targetSdk = 35
-        versionCode = 1000 + buildNumber
+        versionCode = 1055
         versionName = "1.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
