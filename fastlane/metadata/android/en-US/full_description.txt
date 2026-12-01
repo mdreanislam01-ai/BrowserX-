@@ -1,4 +1,4 @@
-BrowserX³ is a fast, lightweight Android web browser built on the system WebView. It is free and open source, with no account and no tracking.
+BrowserX is a fast, lightweight Android web browser built on the system WebView. It is free and open source, with no account and no tracking.
 
 Features:
 
@@ -14,4 +14,4 @@ Features:
 • Home page with search and quick links (Google, YouTube, Facebook).
 • In-app updates — check for a new version from Settings or the menu and install it without leaving the app.
 
-BrowserX³ uses the Android System WebView engine. It is written from scratch; no code is copied from any other browser.
+BrowserX uses the Android System WebView engine. It is written from scratch; no code is copied from any other browser.
